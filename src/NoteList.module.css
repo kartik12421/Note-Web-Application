@@ -1,0 +1,13 @@
+.card {
+  transition:
+    translate ease-in-out 140ms,
+    box-shadow ease-in-out 140ms,
+    border-color ease-in-out 140ms;
+}
+
+.card:hover,
+.card:focus {
+  translate: 0 -8px;
+  box-shadow: 0 24px 45px rgba(0, 0, 0, 0.35);
+  border-color: rgba(255, 255, 255, 0.35);
+}

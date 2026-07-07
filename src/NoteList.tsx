@@ -65,7 +65,7 @@ export function NoteList({
         <span className="eyebrow">Personal Workspace</span>
         <Row className="align-items-end g-3">
           <Col>
-            <h1 className="display-title">Notes</h1>
+            <h1 className="display-title">Notes...</h1>
             <p className="hero-copy mb-0">
               Capture ideas, shape drafts, and keep everything readable in one
               focused monochrome workspace.
